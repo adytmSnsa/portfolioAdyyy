@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Adyatma Eka Santosa — software, hardware, dan engineering.">
+  <title>Adyatma Eka Santosa — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    // Set theme before first paint to avoid a flash when a saved preference exists.
+    try {
+      const saved = localStorage.getItem('adyatma-theme');
+      if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (_) {}
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] } } } };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans antialiased">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Adyatma, ke beranda"><span class="brand-mark">A<span>.</span></span><span>adyatma<span class="brand-muted">/portfolio</span></span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.4 15.3A8.7 8.7 0 0 1 8.7 3.6 8.8 8.8 0 1 0 20.4 15.3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="availability"><span class="pulse-dot"></span> Available for opportunities</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Adyatma Eka<br><span class="gradient-text">Santosa.</span></h1>
+        <p class="hero-role">Software Developer <span class="role-separator">+</span> Hardware Enthusiast</p>
+        <p class="hero-description">Mengubah ide menjadi solusi digital yang fungsional—dari aplikasi, sistem backend, hingga rangkaian elektronik dan otomasi.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="button button-primary">Lihat proyek <span>↗</span></a>
+          <a href="#about" class="button button-secondary">Kenali saya <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-line"></span><span>Based in Indonesia</span><span class="meta-divider">/</span><span>Software · Hardware · Engineering</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-grid" aria-hidden="true"></div>
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+        <div class="profile-card">
+          <div class="profile-card-top"><span class="tiny-label">ENGINEER / DEVELOPER</span><span class="card-dots">•••</span></div>
+          <div class="avatar-art" role="img" aria-label="Ilustrasi abstrak profil developer">
+            <img src="img/foto-profil.jpeg" alt="Foto Adyatma Eka Santosa" class="w-full h-full object-cover rounded-2xl">
+            <div class="avatar-chip chip-one">{" }</div><div class="avatar-chip chip-two">⌘</div>
+          </div>
+          <div class="profile-card-bottom"><div><strong>Adyatma Eka Santosa</strong><span>Building with curiosity</span></div><span class="profile-arrow">↗</span></div>
+        </div>
+        <div class="floating-tag tag-code"><span class="tag-icon">&lt;/&gt;</span><div><b>Clean code</b><small>Thoughtful solutions</small></div></div>
+        <div class="floating-tag tag-circuit"><span class="tag-icon">⌁</span><div><b>Hardware</b><small>Ideas into circuits</small></div></div>
+        <div class="hero-spark spark-a">✳</div><div class="hero-spark spark-b">✦</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span class="muted-heading">Hands-on builder.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro reveal"><span class="quote-mark">“</span><p>Saya adalah developer dan engineering enthusiast yang tertarik pada titik temu antara <strong>software</strong> dan <strong>hardware</strong>.</p></div>
+        <div class="about-detail reveal"><p>Suka memecahkan masalah melalui teknologi—membangun aplikasi yang nyaman digunakan, merancang sistem yang efisien, dan mengeksplorasi bagaimana perangkat fisik dapat terhubung dengan dunia digital.</p><div class="about-stats"><div><strong>05</strong><span>Featured projects</span></div><div><strong>04</strong><span>Core skill areas</span></div><div><strong>∞</strong><span>Things to learn</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="skills">
+      <div class="section-heading section-heading-row reveal"><div><p class="eyebrow">02 / WHAT I DO</p><h2>Skills & <span class="muted-heading">toolbox.</span></h2></div><p class="section-aside">A mix of digital craft<br>and physical systems.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-top"><span class="skill-icon icon-backend">{ }</span><span class="skill-number">01</span></div><h3>Backend</h3><p>Pengembangan API, arsitektur server, basis data, autentikasi, dan integrasi sistem. Berpengalaman dalam merancang database relasional serta membangun endpoint yang aman dan efisien.</p><div class="skill-tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>PostgreSQL</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><span class="skill-icon icon-circuit">⌁</span><span class="skill-number">02</span></div><h3>Circuit Design</h3><p>Perancangan rangkaian elektronik analog dan digital, schematic design, PCB layout, serta simulasi untuk purwarupa sirkuit yang siap diproduksi.</p><div class="skill-tags"><span>Altium</span><span>Proteus</span><span>Eagle</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><span class="skill-icon icon-automation">⌘</span><span class="skill-number">03</span></div><h3>Industrial Automation</h3><p>Sistem kontrol industri, PLC, SCADA, sensor/aktuator, serta integrasi mesin. Memahami ladder diagram dan konfigurasi HMI untuk otomasi pabrik.</p><div class="skill-tags"><span>Omron</span><span>PLC / SCADA</span><span>HMI</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><span class="skill-icon icon-mobile">▣</span><span class="skill-number">04</span></div><h3>Mobile Programming</h3><p>Pengembangan aplikasi mobile cross-platform dengan Flutter dan Dart. Fokus pada UI responsif dan integrasi API backend untuk pengalaman pengguna yang mulus.</p><div class="skill-tags"><span>Flutter</span><span>Dart</span><span>REST API</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading section-heading-row reveal"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects that<br><span class="muted-heading">make things work.</span></h2></div><p class="section-aside">A selection across apps,<br>IoT, backend & engineering.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-wide reveal"><div class="project-art art-bike"><div class="art-label">MOBILE / 01</div><div class="phone-mock"><div class="phone-top"></div><div class="phone-brand">velo<span>.</span></div><div class="bike-illustration"><span class="wheel wheel-a"></span><span class="wheel wheel-b"></span><span class="bike-frame"></span><span class="bike-seat"></span><span class="bike-handle"></span></div><div class="phone-line"></div><div class="phone-line short"></div><div class="phone-button"></div></div><span class="art-caption">Ride your way.</span></div><div class="project-info"><div class="project-type">MOBILE PROGRAMMING <span>01</span></div><h3>E-Commerce Sepeda</h3><p>Aplikasi mobile cross-platform untuk jual-beli sepeda. Mencakup katalog produk, keranjang belanja, checkout, dan integrasi payment gateway menggunakan Flutter serta API backend.</p><div class="project-stack"><span>Flutter</span><span>API</span><span>Payment</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-home"><div class="art-label">WEB & IoT / 02</div><div class="home-dashboard"><div class="dash-head"><span>home<span class="dash-dot">.</span></span><span class="dash-avatar">A</span></div><div class="dash-welcome">Good morning,<br><b>Your home is ready.</b></div><div class="dash-temp"><span>Indoor temperature</span><b>24°<small>C</small></b><div class="temp-wave"></div></div><div class="dash-devices"><span>⌁</span><span>☼</span><span>◉</span></div></div></div><div class="project-info"><div class="project-type">WEB & IoT <span>02</span></div><h3>Smart Home Dashboard</h3><p>Dashboard untuk memantau dan mengontrol perangkat rumah pintar secara real-time dengan Arduino dan protokol MQTT.</p><div class="project-stack"><span>HTML/CSS/JS</span><span>Arduino</span><span>MQTT</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-factory"><div class="art-label">AUTOMATION / 03</div><div class="factory-scene"><div class="factory-top">SORTING SYSTEM <span>● ONLINE</span></div><div class="conveyor"><i class="box-item box-red"></i><i class="box-item box-yellow"></i><i class="box-item box-blue"></i><span class="sensor"></span></div><div class="factory-controls"><span>PLC<br><b>RUN</b></span><span>SCADA<br><b>98.4%</b></span><span>HMI<br><b>ACTIVE</b></span></div></div></div><div class="project-info"><div class="project-type">INDUSTRIAL AUTOMATION <span>03</span></div><h3>Otomasi Penyortiran Barang</h3><p>Simulasi PLC dan SCADA untuk menyortir barang berdasarkan warna dan ukuran, dengan ladder diagram, HMI, dan monitoring operator.</p><div class="project-stack"><span>Omron CX</span><span>PLC</span><span>SCADA / HMI</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-api"><div class="art-label">BACKEND / 04</div><div class="api-window"><div class="api-window-head"><span>inventory.api</span><div><i></i><i></i><i></i></div></div><div class="api-status"><span class="status-pill">GET</span><b>/api/v1/inventory</b></div><pre><span class="code-purple">{</span>
+  <span class="code-blue">"status"</span>: <span class="code-green">"success"</span>,
+  <span class="code-blue">"items"</span>: <span class="code-orange">128</span>,
+  <span class="code-blue">"secure"</span>: <span class="code-green">true</span>
+<span class="code-purple">}</span></pre><div class="api-footer"><span>● API HEALTHY</span><span>200 OK</span></div></div></div><div class="project-info"><div class="project-type">BACKEND <span>04</span></div><h3>RESTful API Inventaris</h3><p>Backend API untuk pengelolaan stok gudang, dilengkapi autentikasi JWT dan database MySQL menggunakan Node.js serta Express.</p><div class="project-stack"><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span></div></div></article>
+        <article class="project-card project-wide reveal">
+          <div class="project-art art-pcb">
+            <div class="art-label">CIRCUIT DESIGN / 05</div>
+            <div class="pcb-board">
+              <div class="pcb-chip">V<br><small>REG</small></div>
+              <span class="pcb-trace trace-1"></span>
+              <span class="pcb-trace trace-2"></span>
+              <span class="pcb-trace trace-3"></span>
+              <span class="pcb-node node-1"></span>
+              <span class="pcb-node node-2"></span>
+              <span class="pcb-node node-3"></span>
+              <span class="pcb-label">DC POWER SUPPLY<br>0—30V</span>
+            </div>
+            <span class="pcb-caption">DESIGNED FOR PRECISION</span>
+          </div>
+          <div class="project-info">
+            <div class="project-type">CIRCUIT DESIGN <span>05</span></div>
+            <h3>PCB Power Supply Variabel</h3>
+            <p>Desain layout PCB dan simulasi rangkaian power supply DC adjustable 0–30V. Simulasi dengan Proteus dan layout akhir menggunakan Altium Designer.</p>
+            <div class="project-stack"><span>Proteus</span>
+              <span>Altium Designer</span><span>PCB Layout</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div class="contact-decoration">✳</div>
+        <p class="eyebrow">04 / GET IN TOUCH</p>
+        <h2>Have an idea?<br><span>Let's build it.</span></h2>
+        <p class="contact-copy">Terbuka untuk kolaborasi, kesempatan, atau sekadar ngobrol tentang teknologi dan engineering.</p>
+        <a class="button button-primary contact-button" href="mailto:dummyadyatma@gmail.com">Say hello <span>↗</span></a>
+        
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">LinkedIn ↗</a>
+          <a href="#" aria-label="GitHub">GitHub ↗</a>
+          <a href="mailto:dummyadyatma@gmail.com" aria-label="Email">Email ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="section-shell footer-inner"><a class="brand" href="#home"><span class="brand-mark">A<span>.</span></span><span>adyatma<span class="brand-muted">/portfolio</span></span></a><p>Designed & built with curiosity.</p><span>© 2026 Adyatma Eka Santosa</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
